@@ -5,3 +5,4 @@ boto3==1.2.2
 PyYAML>=3.10
 schematics==1.1.1
 redis==2.10.5
+docutils>=0.23.1 # not directly required, pinned by Snyk to avoid a vulnerability
